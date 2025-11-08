@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 216 25% 95%; /* #F0F2F5 Very light gray */
+    --foreground: 240 6% 10%; /* Darker gray for text on light background */
+    --card: 0 0% 100%;
+    --card-foreground: 240 6% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 6% 10%;
+    --primary: 231 48% 48%; /* #3F51B5 Deep indigo */
+    --primary-foreground: 0 0% 100%; /* White text on primary */
+    --secondary: 216 15% 85%; /* Lighter gray for secondary elements */
+    --secondary-foreground: 240 6% 10%;
+    --muted: 216 15% 85%;
+    --muted-foreground: 240 4% 46%; /* Muted text color */
+    --accent: 232 40% 66%; /* #7986CB Blue-violet */
+    --accent-foreground: 0 0% 100%; /* White text on accent */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 216 15% 80%; /* Border color */
+    --input: 0 0% 100%; /* Input background */
+    --ring: 231 48% 48%; /* Ring color matching primary */
+    --chart-1: 231 48% 48%;
+    --chart-2: 232 40% 66%;
+    --chart-3: 230 30% 55%;
+    --chart-4: 220 50% 70%;
+    --chart-5: 240 35% 60%;
+    --radius: 0.5rem;
+
+    /* Sidebar specific variables - updated to match theme */
+    --sidebar-background: 231 30% 30%; /* Darker shade of primary for sidebar */
+    --sidebar-foreground: 0 0% 95%; /* Light text for sidebar */
+    --sidebar-primary: 232 40% 66%; /* Accent color for active items in sidebar */
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 231 30% 40%; /* Hover/accent state in sidebar */
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 231 30% 25%;
+    --sidebar-ring: 232 40% 66%;
+  }
+
+  .dark {
+    /* Dark theme remains largely unchanged but could be adjusted if needed */
+    --background: 240 6% 10%;
+    --foreground: 0 0% 95%;
+    --card: 240 6% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 240 6% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 231 48% 52%; /* Slightly lighter primary for dark mode */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 5% 15%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 240 5% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 232 40% 70%; /* Slightly lighter accent for dark mode */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5% 20%;
+    --input: 240 5% 15%;
+    --ring: 231 48% 52%;
+    --chart-1: 231 48% 52%;
+    --chart-2: 232 40% 70%;
+    --chart-3: 230 30% 60%;
+    --chart-4: 220 50% 75%;
+    --chart-5: 240 35% 65%;
+
+    --sidebar-background: 240 6% 12%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 232 40% 70%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 6% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 240 6% 15%;
+    --sidebar-ring: 232 40% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
